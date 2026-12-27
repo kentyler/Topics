@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Topics</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#faf7ef;color:#292923;font:19px/1.55 Georgia,serif}
+main{max-width:765px;margin:auto;padding:clamp(28px,7vw,70px) 6%}
+@media(min-width:765px){main{padding-inline:28px}}
+header{border-top:5px solid #873d28;padding:26px 0}
+h1,h2{font-weight:400;letter-spacing:-.035em;line-height:1.1;margin:0}
+h1{font-size:clamp(56px,10vw,85px)}
+h2{font-size:clamp(34px,6vw,46px);color:#225956}
+ol{list-style:none;margin:0;padding:0;counter-reset:topic;border-top:1px solid #b9b6a6}
+li{counter-increment:topic;border-bottom:1px solid #b9b6a6}
+a{display:grid;grid-template-columns:auto 1fr auto;gap:0 clamp(12px,3vw,24px);color:inherit;text-decoration:none;padding:30px 0}
+a:before{content:counter(topic,decimal-leading-zero);font:600 15px system-ui;color:#90391e;padding-top:9px}
+a:after{content:"→";font-size:29px;color:#90391e;grid-area:1/3}
+a:hover h2,a:focus-visible h2{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:6px}
+p{grid-column:2/-1;margin:12px 0 0;max-width:52ch}
+.study{display:block;margin:-14px 0 24px;padding:0;color:#225956;font:600 16px system-ui;text-decoration:underline;text-underline-offset:4px}.study:before,.study:after{content:none}</style>
+<style>
+.lessons{margin:0 0 26px}.lessons .line{display:grid;grid-template-columns:26px 1fr auto;gap:12px;align-items:center;border-top:1px solid #dcd7ca;padding:12px 0}
+.lessons a{display:block;padding:0;font-size:20px;line-height:1.25}.lessons a:before,.lessons a:after{content:none}.lessons a:hover{text-decoration:underline}
+.lessons span,.lessons .pdf{font:600 14px system-ui;color:#873d28}.lessons .pdf{border:1px solid #c4baac;border-radius:4px;padding:8px 10px}
+@media(max-width:540px){.lessons .line{grid-template-columns:24px 1fr;gap:6px}.lessons .pdf{grid-column:2;justify-self:start}}
+</style></head>
+<body>
+<main>
+<header><h1>Topics</h1></header>
+<nav aria-label="Table of contents">
+<ol>
+  <li>
+    <a href="atonement.html">
+      <h2>Atonement</h2>
+      <p><em>For whom did Christ die?</em> How Christians answered that question across twenty-one centuries, from Paul’s letters to debates over what congregations sing today.</p>
+    </a>
+    <a class="study" href="study.html">Study guide · Eight one-hour sessions</a><!-- lessons --><div class="lessons">
+<div class="line"><span>01</span><a href="session-01.html">What if the dead stay dead?</a><a class="pdf" download href="atonement-01.pdf" aria-label="Download lesson 1 PDF">Download PDF</a></div>
+<div class="line"><span>02</span><a href="session-02.html">Who can grant forgiveness?</a><a class="pdf" download href="atonement-02.pdf" aria-label="Download lesson 2 PDF">Download PDF</a></div>
+<div class="line"><span>03</span><a href="session-03.html">What can a ritual teach?</a><a class="pdf" download href="atonement-03.pdf" aria-label="Download lesson 3 PDF">Download PDF</a></div>
+<div class="line"><span>04</span><a href="session-04.html">Why can’t God simply forgive?</a><a class="pdf" download href="atonement-04.pdf" aria-label="Download lesson 4 PDF">Download PDF</a></div>
+<div class="line"><span>05</span><a href="session-05.html">What can the church offer after Calvary?</a><a class="pdf" download href="atonement-05.pdf" aria-label="Download lesson 5 PDF">Download PDF</a></div>
+<div class="line"><span>06</span><a href="session-06.html">Can I tell you Christ died for you?</a><a class="pdf" download href="atonement-06.pdf" aria-label="Download lesson 6 PDF">Download PDF</a></div>
+<div class="line"><span>07</span><a href="session-07.html">Who is being asked to suffer?</a><a class="pdf" download href="atonement-07.pdf" aria-label="Download lesson 7 PDF">Download PDF</a></div>
+<div class="line"><span>08</span><a href="session-08.html">What can we sing together?</a><a class="pdf" download href="atonement-08.pdf" aria-label="Download lesson 8 PDF">Download PDF</a></div>
+</div><!-- /lessons -->
+  </li>
+  <!-- Add another topic here by copying the li block above. Change the relative filename, heading and description. Numbering is automatic. -->
+</ol>
+</nav>
+</main>
+</body>
+</html>
